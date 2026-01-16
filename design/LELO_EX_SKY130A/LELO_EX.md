@@ -1,0 +1,1 @@
+Simple 1:4 current mirror, schemtaic made in xschem and layout made in magic VLSI

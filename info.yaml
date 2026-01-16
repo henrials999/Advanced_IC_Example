@@ -1,18 +1,16 @@
 library: LELO_EX_SKY130A
 cell: LELO_EX
 # Your name
-author: Anonymous
+author: Henrik Alstadhaug
 # Your github username
-github: analogicus
+github: henrials999
 # Something funny and descriptive
-tagline: The answer is 42
+tagline: Epic pain
 # Your email, if you so wish
-email: anon@anon.com
+email: henrials@stud.ntnu.no
 # Your github site, usually <github username>.github.io
-url: analogicus.github.io
+url: henrials999
 doc:
-  # Make docs
-  #libraries:
-  #   <library>:
-  #       - <cell>
-  #       - <cell>
+  libraries:
+    LELO_EX_SKY130A:
+      - LELO_EX

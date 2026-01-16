@@ -8,7 +8,7 @@ halst
 
 # Why
 
-<explain why you made this module>
+Example project
 
 # How
 
