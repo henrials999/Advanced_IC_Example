@@ -1,0 +1,58 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1768574246
+<< locali >>
+rect 191 1960 448 2040
+rect -96 -200 96 152
+rect 1056 -200 1248 152
+rect -200 -212 1400 -200
+rect -200 -400 281 -212
+rect 481 -400 1400 -212
+<< viali >>
+rect 281 -400 481 -212
+<< metal1 >>
+rect 672 3698 1142 3890
+rect 160 52 224 3352
+rect 288 -206 480 3504
+rect 950 3082 1142 3698
+rect 693 2890 1142 3082
+rect 950 1422 1142 2890
+rect 679 1230 1142 1422
+rect 950 550 1142 1230
+rect 679 358 1142 550
+rect 672 40 864 120
+rect 269 -212 493 -206
+rect 269 -400 281 -212
+rect 481 -400 493 -212
+rect 269 -406 493 -400
+use JNWATR_NCH_4C5F0  xo0<0> ../JNW_ATR_SKY130A
+timestamp 1740610800
+transform 1 0 0 0 1 0
+box -184 -128 1336 928
+use JNWATR_NCH_4C5F0  xo0<1> ../JNW_ATR_SKY130A
+timestamp 1740610800
+transform 1 0 0 0 1 800
+box -184 -128 1336 928
+use JNWATR_NCH_4C5F0  xo1<0> ../JNW_ATR_SKY130A
+timestamp 1740610800
+transform 1 0 0 0 1 2400
+box -184 -128 1336 928
+use JNWATR_NCH_4C5F0  xo1<1> ../JNW_ATR_SKY130A
+timestamp 1740610800
+transform 1 0 0 0 1 3200
+box -184 -128 1336 928
+use JNWATR_NCH_4C5F0  xo1 ../JNW_ATR_SKY130A
+timestamp 1740610800
+transform 1 0 0 0 1 1600
+box -184 -128 1336 928
+<< labels >>
+flabel metal1 s 288 600 480 680 0 FreeSans 400 0 0 0 VSS
+port 2 nsew ground bidirectional
+flabel metal1 s 160 360 224 440 0 FreeSans 400 0 0 0 IBPS_5U
+port 4 nsew signal bidirectional
+flabel metal1 s 672 40 864 120 0 FreeSans 400 0 0 0 IBNS_20U
+port 5 nsew signal bidirectional
+<< properties >>
+string FIXED_BBOX 0 0 1152 4000
+<< end >>
